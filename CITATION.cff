@@ -1,0 +1,53 @@
+{
+  "abstract": "Mōnikke taidanroku [Notes on Medical Conversations] is held by the Fujikawa Collection of Kyoto University Library (RB00005402). This Japanese manuscript records medical conversations and observations. Its accounts of encounters and historical practice are sources for the circulation of medical knowledge. This AI-assisted edition covers all 69 source images with 1083 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812712",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "醫療知識傳播",
+    "Transmission of Medical Knowledge",
+    "歷史醫案",
+    "Historical Case Records",
+    "醫事對談",
+    "Medical Conversations",
+    "磨尼欠對談錄",
+    "Mōnikke taidanroku",
+    "RB00005402"
+  ],
+  "message": "請引用作品版本並附原圖位置。 Cite the edition and source canvas.",
+  "references": [
+    {
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24774124",
+      "title": "《磨尼欠對談錄》OCR 與 Claude 影像初錄",
+      "type": "data",
+      "version": "0.2.0"
+    }
+  ],
+  "title": "磨尼欠對談錄(京都大學 RB00005402,寫本)轉錄 / Mōnikke taidanroku [Notes on Medical Conversations]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812712",
+  "version": "0.3.0"
+}
